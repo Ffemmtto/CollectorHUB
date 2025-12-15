@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Продавцам | CollectorHUB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <meta property="og:title" content="Продай свою коллекцию на CollectorHUB">
+    <meta property="og:description" content="Узнай, как превратить старые наборы в деньги.">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">Collector<span class="logo__hub">HUB</span></a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span>
+            </label>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item--parent">
+                        <a href="for-seller.html" class="nav__link active">For Seller</a>
+                        <ul class="nav__dropdown">
+                            <li><a href="for-seller-advantages.html">Advantages</a></li>
+                            <li><a href="for-seller-advantages.html#calculator">Paid Services</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav__item--parent">
+                        <a href="for-buyer.html" class="nav__link">For Buyer</a>
+                        <ul class="nav__dropdown">
+                            <li><a href="for-buyer.html#advantages">Advantages</a></li>
+                            <li><a href="for-buyer.html#faq">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contacts.html" class="nav__link">Contacts</a></li>
+                </ul>
+                <div class="header__actions">
+                    <a href="for-seller.html" class="btn btn--primary" data-type="primary">Publish</a>
+                    <a href="for-buyer.html" class="btn btn--secondary" data-type="secondary">View</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="height: 400px; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('assets/img/nik-v8pL84kvTTc-unsplash.jpg');">
+            <div class="container hero__content">
+                <h1 class="hero__title">Освободи место для <span class="highlight">Нового</span></h1>
+                <p class="hero__text">Превратите коробки с деталями в деньги. Ваша коллекция может стоить больше, чем вы думаете.</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Как это работает?</h2>
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card__icon" style="color:var(--color-blue)">1</div>
+                        <h3>Сделайте фото</h3>
+                        <p>Достаньте набор, смахните пыль и сделайте пару ярких фото при дневном свете.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card__icon" style="color:var(--color-red)">2</div>
+                        <h3>Опишите детали</h3>
+                        <p>Укажите серию, год и состояние. Наша форма подскажет нужные поля.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card__icon" style="color:var(--color-primary-dark)">3</div>
+                        <h3>Получите деньги</h3>
+                        <p>Покупатель оплачивает через безопасную сделку. Вы отправляете товар.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding bg-light">
+            <div class="container">
+                <h2 class="section-title">Почему продают у нас?</h2>
+                <div class="grid-2">
+                    <div class="feature">
+                        <h3>🎯 Целевая аудитория</h3>
+                        <p>Здесь нет случайных людей, только фанаты, которые ищут именно то, что у вас есть.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>⚖️ Честная оценка</h3>
+                        <p>Мы показываем историю продаж похожих наборов, чтобы вы не продешевили.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section-padding">
+            <div class="container" style="max-width: 800px;">
+                <h2 class="section-title">Вопросы Продавцов</h2>
+                
+                <details>
+                    <summary>Сколько стоит размещение?</summary>
+                    <div class="faq-content">Базовое размещение бесплатно! Плата берется только за выделение объявления в топ.</div>
+                </details>
+
+                <details>
+                    <summary>Как отправить хрупкий конструктор?</summary>
+                    <div class="faq-content">Мы рекомендуем разбирать наборы и упаковывать детали в зип-лок пакеты, а затем в жесткую коробку с пупырчатой пленкой.</div>
+                </details>
+                
+                <details>
+                    <summary>Что если у набора нет коробки?</summary>
+                    <div class="faq-content">Не проблема! Многие коллекционеры ищут именно детали. Просто честно укажите "Без коробки" в описании.</div>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__content">
+            <div class="footer__col">
+                <a href="#" class="footer__logo">CollectorHUB</a>
+                <p>© 2025 Все права защищены.</p>
+            </div>
+            <div class="footer__col">
+                <h3>Меню</h3>
+                <ul>
+                    <li><a href="for-seller.html">Продавцам</a></li>
+                    <li><a href="for-buyer.html">Покупателям</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h3>Помощь</h3>
+                <ul>
+                    <li><a href="policy.html">Политика</a></li>
+                    <li><a href="for-seller.html#faq">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

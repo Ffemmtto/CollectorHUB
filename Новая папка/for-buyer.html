@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Покупателям | CollectorHUB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">Collector<span class="logo__hub">HUB</span></a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
+            <label for="nav-toggle" class="nav-toggle-label"><span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span></label>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item--parent">
+                        <a href="for-seller.html" class="nav__link">For Seller</a>
+                        <ul class="nav__dropdown">
+                            <li><a href="for-seller-advantages.html">Advantages</a></li>
+                            <li><a href="for-seller.html#faq">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav__item--parent">
+                        <a href="for-buyer.html" class="nav__link active">For Buyer</a>
+                        <ul class="nav__dropdown">
+                            <li><a href="for-buyer.html#advantages">Advantages</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contacts.html" class="nav__link">Contacts</a></li>
+                </ul>
+                <div class="header__actions">
+                    <a href="for-seller.html" class="btn btn--primary" data-type="primary">Publish</a>
+                    <a href="for-buyer.html" class="btn btn--secondary" data-type="secondary">View</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="height: 400px; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('assets/img/ben-griffiths-J1FBR-U0cGg-unsplash.jpg');">
+            <div class="container hero__content">
+                <h1 class="hero__title">Найди <span class="highlight" style="color: var(--color-secondary);">Свой</span> Раритет</h1>
+                <p class="hero__text">Тысячи предложений от коллекционеров со всего мира.</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Как купить безопасно?</h2>
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card__icon">🔍</div>
+                        <h3>Найдите лот</h3>
+                        <p>Используйте фильтры по серии, году и состоянию (MISB, б/у).</p>
+                    </div>
+                    <div class="card">
+                        <div class="card__icon">💬</div>
+                        <h3>Обсудите</h3>
+                        <p>Запросите дополнительные фото у продавца в чате.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card__icon">📦</div>
+                        <h3>Получите</h3>
+                        <p>Деньги резервируются и переводятся продавцу только после получения вами посылки.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="advantages" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="section-title">Плюсы для покупателей</h2>
+                <ul style="max-width: 600px; margin: 0 auto; font-size: 1.1rem; list-style: circle; padding-left: 20px;">
+                    <li style="margin-bottom: 15px;"><strong>Гарантия подлинности:</strong> Мы баним продавцов подделок (Lepin и др.).</li>
+                    <li style="margin-bottom: 15px;"><strong>Редкие детали:</strong> Можно купить отдельную минифигурку, а не целый набор.</li>
+                    <li style="margin-bottom: 15px;"><strong>Система споров:</strong> Арбитраж сервиса всегда на страже справедливости.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="faq" class="section-padding">
+            <div class="container" style="max-width: 800px;">
+                <h2 class="section-title">Частые вопросы</h2>
+                <details>
+                    <summary>Что значит MISB?</summary>
+                    <div class="faq-content">Mint In Sealed Box — новый набор в запечатанной коробке, идеальное состояние.</div>
+                </details>
+                <details>
+                    <summary>Как вернуть товар?</summary>
+                    <div class="faq-content">Если товар не соответствует описанию, вы можете открыть спор в течение 3 дней после получения.</div>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__content">
+            <div class="footer__col"><a href="#" class="footer__logo">CollectorHUB</a><p>© 2025.</p></div>
+            <div class="footer__col"><h3>Меню</h3><ul><li><a href="for-seller.html">Продавцам</a></li><li><a href="contacts.html">Контакты</a></li></ul></div>
+            <div class="footer__col"><h3>Помощь</h3><ul><li><a href="policy.html">Политика</a></li></ul></div>
+        </div>
+    </footer>
+</body>
+</html>

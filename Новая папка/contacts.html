@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | CollectorHUB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">Collector<span class="logo__hub">HUB</span></a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
+            <label for="nav-toggle" class="nav-toggle-label"><span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span></label>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item--parent"><a href="for-seller.html" class="nav__link">For Seller</a>
+                        <ul class="nav__dropdown"><li><a href="for-seller-advantages.html">Advantages</a></li><li><a href="for-seller.html#faq">FAQ</a></li></ul>
+                    </li>
+                    <li class="nav__item--parent"><a href="for-buyer.html" class="nav__link">For Buyer</a>
+                        <ul class="nav__dropdown"><li><a href="for-buyer.html#advantages">Advantages</a></li><li><a href="for-buyer.html#faq">FAQ</a></li></ul>
+                    </li>
+                    <li><a href="contacts.html" class="nav__link active">Contacts</a></li>
+                </ul>
+                <div class="header__actions">
+                    <a href="for-seller.html" class="btn btn--primary" data-type="primary">Publish</a>
+                    <a href="for-buyer.html" class="btn btn--secondary" data-type="secondary">View</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-padding">
+            <div class="container">
+                <h1 class="section-title">Свяжитесь с нами</h1>
+                
+                <div class="grid-2">
+                    <div>
+                        <div class="card" style="text-align: left; margin-bottom: 30px;">
+                            <h3>Наш офис</h3>
+                            <p><strong>Email:</strong> support@collectorhub.com</p>
+                            <p><strong>Время работы:</strong> Пн-Пт, 10:00 - 19:00</p>
+                            <p><strong>Адрес:</strong> г. Москва, ул. Лесная, д. 5</p>
+                        </div>
+                        <div class="map-container">
+                             <img src="assets/img/map.png" alt="Карта проезда" style="background: #ddd; display: flex; align-items: center; justify-content: center; text-align: center; color: #666;">
+                        </div>
+                    </div>
+
+                    <form action="#" method="POST" style="background: white; padding: 30px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.05);">
+                        <h3>Напишите нам</h3>
+                        <label for="name">Ваше имя</label>
+                        <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Ваш вопрос..." required></textarea>
+
+                        <button type="submit" class="btn btn--primary" style="width: 100%;">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__content">
+            <div class="footer__col"><a href="#" class="footer__logo">CollectorHUB</a><p>© 2025.</p></div>
+            <div class="footer__col"><h3>Меню</h3><ul><li><a href="for-seller.html">Продавцам</a></li><li><a href="contacts.html">Контакты</a></li></ul></div>
+            <div class="footer__col"><h3>Помощь</h3><ul><li><a href="policy.html">Политика</a></li></ul></div>
+        </div>
+    </footer>
+</body>
+</html>
